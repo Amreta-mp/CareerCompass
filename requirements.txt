@@ -1,0 +1,8 @@
+langchain>=0.1.0
+openai>=0.27.0
+faiss-cpu>=1.7.4
+tiktoken
+python-dotenv
+pypdf
+langgraph>=0.1.0  # optional: if this isn't available, code falls back to a simple orchestrator
+unstructured

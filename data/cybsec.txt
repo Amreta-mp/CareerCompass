@@ -1,0 +1,17 @@
+Career Path: Cybersecurity Analyst
+Key Skills: Networking, Ethical Hacking, Cryptography, Penetration Testing, Risk Assessment
+Educational Path: B.Tech in IT / CSE → Certifications (CEH, CISSP, CompTIA Security+)
+Career Roles: Security Analyst, Penetration Tester, SOC Analyst
+Job Sectors: Banking, Government, IT Services, Cloud Security
+Learning Resources:
+
+The Web Application Hacker’s Handbook — Dafydd Stuttard
+
+Metasploit: The Penetration Tester’s Guide — David Kennedy
+
+TryHackMe, HackTheBox practice labs
+Career Tips:
+
+Learn Linux and network basics thoroughly.
+
+Stay updated on vulnerabilities via CVE databases.

@@ -1,0 +1,15 @@
+Career Path: Data Analyst
+Key Skills: Excel, SQL, Python (Pandas, NumPy), Power BI, Data Visualization
+Educational Path: BBA / B.Sc. / B.Tech with focus on Analytics or Statistics
+Career Roles: Business Analyst, Data Analyst, BI Specialist
+Job Sectors: Finance, Healthcare, E-commerce, Consulting
+Learning Resources:
+
+Storytelling with Data — Cole Nussbaumer Knaflic
+
+Google Data Analytics Professional Certificate
+Career Tips:
+
+Practice case studies using Kaggle datasets.
+
+Learn data storytelling for impactful presentations.

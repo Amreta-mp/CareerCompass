@@ -1,0 +1,17 @@
+Career Path: AI / Machine Learning Engineer
+Key Skills: Python, Data Preprocessing, Deep Learning, Model Deployment, SQL, Git
+Educational Path: B.Tech in CSE / ECE → M.Tech or certifications in AI / ML
+Career Roles: Data Scientist, ML Engineer, Research Engineer, AI Consultant
+Job Sectors: Tech Companies, Startups, Research Labs, Healthcare, Finance
+Learning Resources:
+
+Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow — Aurélien Géron
+
+Deep Learning — Ian Goodfellow
+
+Kaggle projects and GitHub ML pipelines
+Career Tips:
+
+Build an AI portfolio with real-world datasets.
+
+Learn MLOps tools for model deployment.
